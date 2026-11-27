@@ -1,0 +1,6 @@
+[tools]
+ruby = "latest"
+
+[tasks.serve]
+description = "start server"
+run = 'bundle exec jekyll serve'
