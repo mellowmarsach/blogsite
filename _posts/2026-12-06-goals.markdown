@@ -1,0 +1,31 @@
+---
+layout: post
+title: "Hello World"
+date: 2026-12-06 09:29:00 -0700
+categories: personal
+---
+
+**Good Morning, Internet!** (I say "good morning", but I'm about to go to sleep)
+
+I will be honest. I've made this website and this blog post with only one goal: to get a job in the tech industry. The website itself isn't much of a sales pitch - it uses Jekyll, which is made for blog websites and includes the front-end design out of the box. It's not going to win me any brownie points. Instead, I'm hoping that by putting my experiences into words and clearly-defined articles, I can better articulate who I am.
+
+Supposedly, recruiters like it when you can clearly articulate your story and what you bring to the company. That's not me. Sure, I could say I had three productive years as a full-stack engineer at Oracle. I could neglect to mention that most my work was for bugfixes and peripheral, non-critical UI work, and that I got laid off right as AI was really starting to take off. Lord knows I could really use some "experienced with AI" in my resume right now. But what if they ask me about my hobbies, my personal projects?
+
+It's not like I don't have any. A dozen putative attempts at game dev, a couple cheap browser scripts to keep me off reddit, that youtube trend that goes "one hour of silence interrupted by _insert loud noise here_" but in website form, and now this blogsite. But most of these mini-projects were never completed, and more damningly, they don't lead anywhere. There's no narrative: these projects don't say I have a field of expertise, or that I'm particularly driven.
+
+So, here I am. Through writing, I can clearly define my goals and give my projects a voice. I can plan in a way that these projects build towards something. That's got to count for something, right?
+
+### By The Way
+
+Did you know that the ancestor of all land animals had **three eyes**?
+
+Every land animal you can think of - cat, bird, crocodile, your annoying neighbor (not that I have one) - all are descended from a creature which had three eyes.
+
+Ok, I'm being misleading. [Here's the wikipedia article, for reference][parietal-eye]. The third eye is only a light-sensing organ - it can't do anything as complex as forming images or viewing surroundings. Because our first two eyes can sense light levels just fine on their own, the third eye was effectively redundant, and so many groups of animals lost it. Not all of them - most lizards, salamanders, and frogs still have that third eye on the top of their head.
+
+In mammals, the third eye eventually atrophied into the [Pineal Gland][pineal-gland]. If you don't know what that is - it's the gland that regulates sleep patterns through the production of Melatonin. That evolution makes a lot of sense, if you think of it! If you're an organ whose job is to produce melatonin at night - you'd need to be hooked up to a light-sensing organ to know that it really is night, and not day. That's more or less how it works in the animals that retained the third eye. Mammals just 'got smart' (in an evolutionary sense) and switched to using their two main eyes, allowing them to ditch the third.
+
+Hope you enjoyed that little tidbit. Thank you for reading!
+
+[parietal-eye]: https://en.wikipedia.org/wiki/Parietal_eye
+[pineal-gland]: https://en.wikipedia.org/wiki/Pineal_gland
