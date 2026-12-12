@@ -4,3 +4,7 @@ ruby = "latest"
 [tasks.serve]
 description = "start server"
 run = 'bundle exec jekyll serve'
+
+[tasks.install]
+description = "install dependencies"
+run = "bundle install"
