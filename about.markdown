@@ -1,10 +1,15 @@
 ---
 layout: page
-title: About Me
+title: About
 permalink: /about/
 ---
 
 _Last Updated: Dec 11, 2026_
+
+### Aedin Clay
+
+<p> West Jordan, Utah, USA</p>
+[Email] [email] // [Github] [github-profile] // [Tumblr] [tumblr-profile]
 
 Good day, internet stranger. Now, I've heard we shouldn't share our personal info with strangers on the internet, but you know what? The world could use a little more trust and openness.
 
@@ -23,3 +28,6 @@ _(For 'Personality')_
 - I support 🏳️‍⚧️ woo
 
 [spotify-profile]: https://open.spotify.com/user/aedinclaysemail?si=90bc8263570c4952
+[email]: mailto:clayaedinh.us@gmail.com
+[github-profile]: https://github.com/mellowmarsach
+[tumblr-profile]: https://mellow-marsach.tumblr.com/
