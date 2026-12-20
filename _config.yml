@@ -29,7 +29,8 @@ github_username: mellowmarsach
 tumblr_username: mellow-marsach
 
 # Build settings
-theme: minima
+# theme: minima
+theme: no-style-please
 plugins:
   - jekyll-feed
 
