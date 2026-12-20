@@ -25,7 +25,7 @@ _(For 'Personality')_
 - Victoria 3 by Paradox Interactive is one of those cursed artifacts that pulls you in with false joy and, in exchange, sucks all your time away.
 - The Hungry Man frozen meal with turkey & cranberry sauce is my staple food. (Jokes aside, I do enjoy cooking. I made a really good eggplant parm last week. It was the first time I _didn't_ get tired of eating meal prep after eating it 4 days straight.)
 - Uh... music is nice? But my music tastes are impossible to explain. Might as well share my [spotify profile][spotify-profile]...
-- I support 🏳️‍⚧️ woo
+- I support 🏳️‍⚧️ woo (for you darkmoders out there, that's the trans flag)
 
 [spotify-profile]: https://open.spotify.com/user/aedinclaysemail?si=90bc8263570c4952
 [email]: mailto:clayaedinh.us@gmail.com
